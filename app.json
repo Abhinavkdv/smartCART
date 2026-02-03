@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "SmartCART",
+    "slug": "smartcart",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1a1a2e"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.smartcart.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1a1a2e"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.smartcart.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "groqApiKey": "${GROQ_API_KEY}",
+      "serpApiKey": "${SERP_API_KEY}",
+      "eas": {
+        "projectId": "12b2b702-8bf1-4f26-8eb4-ae1b00915343"
+      }
+    }
+  }
+}
